@@ -1,0 +1,509 @@
+html, body{
+    margin: 0;
+    padding: 0;
+}
+body{
+background-color: #a5dbe2;
+font-family: "Playfair Display", serif;
+font-weight: bold;
+font-style: normal;
+}
+.heading{
+    background-color: #825191;
+    padding: 0rem 1rem 4rem;
+    position: relative;
+}
+.nav-desktop{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding-top: 3.5rem;
+}
+.nav-desktop a{
+    background-color: #b25889;
+    color: white;
+    padding: .5rem;
+    text-decoration: none;
+    font-size: 1rem;
+    font-family: "Playfair Display", serif;
+    font-weight: 700;
+}
+.nav-desktop a:hover{
+    color: #a5dbe2;
+}
+.logo{
+   position: absolute;
+   top: -20px;
+   left: 50%;
+   transform: translateX(-50%);
+   width: 260px;
+   height: 260px;
+   border-radius: 50%;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   z-index: 10;
+}
+.logo img{
+    width: 70%;
+    height: auto;
+    display: block;
+}
+.home-icon{
+    position: absolute;
+    top: 1.5rem;
+    right: 1.5rem;
+    z-index: 15;
+}
+.home-icon img{
+    width: 40px;
+    height: auto;
+    display: block;
+}
+.home-icon:hover{
+    color: #a5dbe2;
+}
+.content{
+    display: grid;
+    grid-template-columns: 2fr 1fr 2fr;
+    gap: 2rem;
+    padding: 3rem;
+}
+.slogan{
+    background-color: #825191;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.slogan h2{
+    font-size: 3rem;
+    font-family: "Playfair Display", serif;
+    color: white;
+}
+.images{
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+.images img{
+    width: 100%;
+    height: auto;
+}
+.reviews{
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+.review{
+    background-color: #825191;
+    color: white;
+    padding: 2rem;
+    text-align: center;
+    font-size: 1.5rem;
+    font-family: "Playfair Display", serif;
+}
+.nav-mobile{
+    display: none;
+}
+.about-content{
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1.5fr;
+    gap: 3rem;
+    padding: 3rem;
+    align-items: start;
+}
+.mission-title{
+    background-color: #825191;
+    color: white;
+    text-align: center;
+    font-size: 2.2rem;
+    padding: 1rem 0;
+    margin: 0 0 1.5rem;
+    font-family: "Playfair Display", serif;
+    font-weight: bold;
+}
+.mission-body{
+    background-color: #825191;
+    color: white;
+    padding: 2rem;
+    text-align: center;
+    line-height: 1.5;
+    font-size: 1rem;
+    font-family: "Playfair Display", serif;
+    font-weight: bold;
+}
+.owner-section{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.owner-caption{
+    width: 100%;
+    background-color: #a5dbe2;
+    color: white;
+    font-family: "Playfair Display", serif;
+    text-align: center;
+    padding: .5rem .5rem;
+    margin-bottom: .25rem;
+}
+.owner-name{
+    margin: 0;
+    font-style: italic;
+    font-weight: 400;
+    font-size: .85rem;
+}
+.owner-role{
+    margin: 0;
+    font-size: .8rem;
+    font-weight: 400;
+    font-style: italic;
+}
+.owner-photo{
+    width: 100%;
+    max-width: 320px;
+    height: auto;
+    display: block;
+}
+.panel-title{
+    background-color: #825191;
+    color: white;
+    font-family: "Playfair Display", serif;
+    text-align: center;
+    font-size: 2.2rem;
+    font-weight: bold;
+    padding: 1rem 0;
+    margin: 0 0 1.5rem;
+}
+.panel-text{
+    background-color: #825191;
+    color: white;
+    font-family: "Playfair Display", serif;
+    padding: 2rem;
+    text-align: center;
+    font-weight: bold;
+    line-height: 1.6;
+    font-size: 1rem;
+}
+.staff-page{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    padding: 3rem;
+    align-items: start;
+}
+.staff-grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2.2rem 2.5rem;
+}
+.staff-card{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.staff-name{
+    width: 100%;
+    background-color: #825191;
+    color: white;
+    font-family: "Playfair Display", serif;
+    text-align: center;
+    padding: .9rem .75rem;
+    font-size: 1.1rem;
+}
+.staff-schedule{
+    display: inline-block;
+    margin-top: .6rem;
+    background-color: #b25889;
+    color: white;
+    font-family: "Playfair Display", serif;
+    text-decoration: none;
+    padding: .45rem 2.2rem;
+    font-size: 1.05rem;
+}
+.staff-photo img{
+    width: 100%;
+    height: auto;
+    display: block;
+}
+.products-page{
+    padding: 3rem;
+}
+.products-grid{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2.5rem;
+    align-items: start;
+}
+.product-card{
+    display: flex;
+    flex-direction: column;
+}
+.product-image{
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+}
+.product-image img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+.product-description{
+    background-color: #b25889;
+    color: white;
+    font-family: "Playfair Display", serif;
+    text-align: center;
+    padding: .8rem;
+    font-size: 1rem;
+}
+.contact-page{
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 3rem;
+    padding: 3rem;
+    align-items: start;
+}
+.interior-photo{
+    margin: 0;
+    width: 100%;
+    max-width: 520px;
+}
+.interior-photo img{
+    width: 100%;
+    height: auto;
+    display: block;
+}
+.address-caption{
+    background-color: #b25889;
+    color: white;
+    font-family: "Playfair Display", serif;
+    text-align: center;
+    padding: .8rem 1rem;
+    font-size: .95rem;
+}
+.contact-right{
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    padding-top: 2rem;
+}
+.contact-bar{
+    background-color: #b25889;
+    color: white;
+    font-family: "Playfair Display", serif;
+    padding: .8rem 1rem;
+    text-align: center;
+    font-size: 1rem;
+    width: 85%;
+    margin-left: auto;
+    margin-right: auto;
+}
+.social-item{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.social-grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    justify-items: center;
+    align-items: start;
+    margin-top: .5rem;
+}
+.social-icon img{
+    width: 110px;
+    height: 110px;
+    object-fit: contain;
+    display: block;
+}
+.social-handle{
+    background-color: #b25889;
+    color: white;
+    font-family: "Playfair Display", serif;
+    text-align: center;
+    padding: .5rem 1rem;
+    margin-top: .8rem;
+    font-size: .95rem;
+    width: 120px;
+}
+@media (max-width: 1000px){
+    .nav-desktop{
+        display: none;
+    }
+    .home-icon{
+        display: none;
+    }
+    .nav-mobile{
+        display: block;
+        position: absolute;
+        right: .3rem;
+        top: 1rem;
+        padding: 0;
+        width: 120px;
+        z-index: 10;
+    }
+    .mobile-sections{
+        display: block;
+    }
+   .mobile-sections a{
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: .4rem .6rem;
+    background-color: #b25889;
+    margin-bottom: .3rem;
+    font-size: .8rem;
+   }
+   .mobile-sections a:hover{
+    background-color: #a5dbe2;
+   }
+   .logo{
+    position: relative;
+    top: 0.75rem;
+    left: 0;
+    transform: none;
+    width: 190px;
+    height: 190px;
+    margin: 1rem auto 0;
+    z-index: 50;
+   }
+   .logo img{
+    width: 100%;
+    height: auto;
+    display: block;
+   }
+   .content{
+    grid-template-columns: 1fr;
+    padding: 2rem;
+    }
+    .slogan{
+        margin-bottom: 2rem;
+    }
+    .reviews{
+        margin-top: 2rem;
+    }
+  .about-content{
+    margin-top: 5rem;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    padding: 1.5rem;
+  }
+  .panel-title{
+    font-size: 1.8rem;
+    padding: 1rem;
+    color: white;
+    font-family: "Playfair Display", serif;
+  }
+  .panel-text{
+    font-size: .9rem;
+    padding: 1.2rem;
+    line-height: 1.5;
+    font-family: "Playfair Display", serif;
+    color: white;
+  }
+  .mission-title{
+    font-size: 1.8rem;
+    padding: 1rem;
+    color: white;
+    font-family: "Playfair Display", serif;
+  }
+  .mission-body{
+    font-size: .9rem;
+    padding: 1.2rem;
+    line-height: 1.5;
+    font-family: "Playfair Display", serif;
+    color: white;
+  }
+  .owner-section{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    align-items: center;
+    margin-top: 1rem;
+  }
+  .owner-photo{
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+  .owner-caption{
+    color: white;
+    font-family: "Playfair Display", serif;
+    padding: 1rem;
+    font-style: italic;
+    text-align: center;
+    font-size: .9rem;
+  }
+  .owner-name{
+    font-size: 1rem;
+  }
+  .owner-role{
+    font-size: 1rem;
+  }
+  .staff-page{
+    grid-template-columns: 1fr;
+    padding: 1.5rem;
+    gap: 1.5rem;
+  }
+  .staff-photo{
+    order: 1;
+  }
+  .staff-list{
+    order: 2;
+  }
+  .staff-grid{
+    grid-template-columns: 1fr 1fr;
+    gap: 1.2rem 1.2rem;
+  }
+  .staff-name{
+    font-size: .95rem;
+    padding: .7rem .6rem;
+  }
+  .staff-schedule{
+    font-size: .95rem;
+    padding: .35rem 1.5rem;
+  }
+  .products-page{
+    padding: 1.5rem;
+    margin-top: 6rem;
+  }
+  .products-grid{
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+  }
+  .product-description{
+    padding: .6rem;
+    font-size: .93rem;
+  }
+  .contact-page{
+    grid-template-columns: 1fr;
+    padding: 1.5rem;
+    margin-top: 6rem;
+    gap: 1.5rem;
+  }
+  .interior-photo{
+    max-width: 100%;
+  }
+  .contact-right{
+    padding-top: 0;
+    gap: 1.2rem;
+  }
+  .contact-bar{
+    width: 80%;
+    font-size: .95rem;
+  }
+  .social-grid{
+    gap: 1.5rem;
+  }
+  .social-icon img{
+    width: 90px;
+    height: 90px;
+  }
+  .social-handle{
+    width: 110px;
+    font-size: .9rem;
+  }
+}
+
